@@ -8,6 +8,12 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "services", "services", "{CA
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuestionService", "QuestionService\QuestionService.csproj", "{F06C64B2-441E-422B-9ADF-64B62543B3ED}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SearchService", "SearchService\SearchService.csproj", "{28C48070-4C43-4F2A-8B06-9ABCF1B8D338}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "common", "common", "{A101A244-82C1-4318-A811-2ED9113FACFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Contracts", "Contracts\Contracts.csproj", "{CFF6D998-511C-44C2-B69C-FDC7614EF400}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -26,8 +32,18 @@ Global
 		{F06C64B2-441E-422B-9ADF-64B62543B3ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F06C64B2-441E-422B-9ADF-64B62543B3ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F06C64B2-441E-422B-9ADF-64B62543B3ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28C48070-4C43-4F2A-8B06-9ABCF1B8D338}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28C48070-4C43-4F2A-8B06-9ABCF1B8D338}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28C48070-4C43-4F2A-8B06-9ABCF1B8D338}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28C48070-4C43-4F2A-8B06-9ABCF1B8D338}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFF6D998-511C-44C2-B69C-FDC7614EF400}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFF6D998-511C-44C2-B69C-FDC7614EF400}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFF6D998-511C-44C2-B69C-FDC7614EF400}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFF6D998-511C-44C2-B69C-FDC7614EF400}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{F06C64B2-441E-422B-9ADF-64B62543B3ED} = {CA5C8F37-1470-4DE3-8364-5FA413D3DACF}
+		{28C48070-4C43-4F2A-8B06-9ABCF1B8D338} = {CA5C8F37-1470-4DE3-8364-5FA413D3DACF}
+		{CFF6D998-511C-44C2-B69C-FDC7614EF400} = {A101A244-82C1-4318-A811-2ED9113FACFC}
 	EndGlobalSection
 EndGlobal
